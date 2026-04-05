@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<title>Za Ninu </title>
+
+<style>
+body {
+    background-color: black;
+    text-align: center;
+    font-family: Arial;
+    color: white;
+}
+
+/* NASLOV */
+h1 {
+    margin-top: 80px;
+    font-size: 50px;
+}
+
+/* SRCE */
+.heart {
+    width: 100px;
+    height: 100px;
+    background-color: #66ccff;
+    position: relative;
+    transform: rotate(-45deg);
+    margin: 50px auto;
+    cursor: pointer;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background-color: #66ccff;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.heart::before {
+    top: -50px;
+    left: 0;
+}
+
+.heart::after {
+    left: 50px;
+    top: 0;
+}
+
+/* SLIKA */
+#slika {
+    display: none;
+    margin-top: 30px;
+    max-width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #66ccff;
+}
+
+/* TEKST ISPOD */
+#poruka {
+    display: none;
+    margin-top: 20px;
+    font-size: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Za Ninu </h1>
+
+<div class="heart" onclick="pokaziSliku()"></div>
+
+<img id="slika" src="slikaa.jpg">
+
+<div id="poruka">VOLI TE CRNJA </div>
+
+<script>
+function pokaziSliku() {
+    document.querySelector(".heart").style.display = "none";
+    document.getElementById("slika").style.display = "block";
+    document.getElementById("poruka").style.display = "block";
+}
+</script>
+
+</body>
+</html>
